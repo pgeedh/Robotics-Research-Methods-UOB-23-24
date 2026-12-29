@@ -42,7 +42,7 @@ The proposal also includes a literature review, an impact assessment, a risk reg
 
 **Timeline**
 
-![Gantt chart for the proposed dissertation](images/gantt.png)
+![Task timeline for the proposed dissertation, May to September 2024](images/timeline.png)
 
 **Risk heat map**
 
