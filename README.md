@@ -1,25 +1,63 @@
-# RRTM Assessment 1: Critical Evaluation of Robotics Research
+# Robotics Research Technology and Methods (RRTM)
 
-## Project Overview
-This repository contains the portfolio of critical evaluations for the Robotics Research Technology and Methods (RRTM) module, specifically for Assessment 1. This assessment involves weekly reports that critically evaluate the robotics research presented in seminars and reading group sessions.
+MSc Robotics, University of Bristol and UWE Bristol (2023-2024)
 
-### Contents
-- **Weekly Reports**: Each report critically evaluates up to two RRTM seminars and two research papers discussed in the reading groups.
-- **Seminar Summaries**: Brief summaries and reflections on the key research areas and challenges discussed in the seminars.
-- **Research Paper Reviews**: Summaries and critical analyses of the research papers presented in the reading groups.
+Two pieces of coursework: a portfolio of critical evaluations of robotics research, and a dissertation proposal on SLAM for autonomous mobile robots.
 
-# RRTM Assessment 2: Research Proposal for SLAM in Autonomous Mobile Robots
+## Contents
 
-## Project Overview
-This repository hosts the research proposal for the dissertation project under the Robotics Research Technology and Methods (RRTM) module, specifically for Assessment 2. The project focuses on developing and validating an advanced SLAM (Simultaneous Localization and Mapping) framework for Autonomous Mobile Robots (AMRs) operating in complex, machinery-dense environments.
+| File | What it is |
+|---|---|
+| [Portfolio](Submission/RRTM_Portfolio.pdf) | Assessment 1: critical evaluations of seminars and reading group papers |
+| [Dissertation proposal](Submission/RRTM_Assignment_2_Dissertation_Proposal_%20.pdf) | Assessment 2: SentryMax, March 2024 |
+| [Specifications](Assessment%20%201%20%26%202%20Specification) | Assessment guidelines from the module |
 
-### Contents
-- **Aims and Objectives**: Clearly defines the scope and goals of the project.
-- **Motivation**: Establishes the need for the project and its potential impact on the field.
-- **Literature Review**: Evaluates the state-of-the-art technologies and methodologies related to SLAM and AMRs.
-- **Impact Assessment**: Considers the social, environmental, economic, political, legal, and ethical implications of the project.
-- **Risk Register**: Identifies potential risks and outlines mitigation strategies.
-- **Timeline**: A Gantt chart dividing the project into subtasks with appropriate time allocations.
-- **Sustainability Assessment**: An appendix focusing on the sustainability of the materials and processes used in the project.
+## Assessment 1: research portfolio
 
+Weekly evaluations of robotics research from 18 seminars and the reading group sessions. Topics include:
 
+- Dexterous manipulation, soft robotics and morphological computation
+- Aerial, multi-robot and swarm systems
+- Tactile sensing for prosthetics, assistive and rehabilitation robotics
+- Robot learning, computer vision and autonomous driving
+- Collaborative robots and robots for nuclear environments
+
+## Assessment 2: SentryMax proposal
+
+**SentryMax: Mapping and Navigation Guiding Through the Labyrinth of Machinery.** A proposed SLAM framework that lets mobile robots map and move through indoor spaces crowded with machinery, and share the maps with each other.
+
+This is a research proposal. The repository contains the plan, not an implementation or results.
+
+```mermaid
+flowchart LR
+    A[CAD model of the space] --> B[Gazebo simulation and teleoperation]
+    B --> C[SLAM with LiDAR and depth cameras]
+    C --> D[Exploration of unknown areas with RRT]
+    D --> E[Dynamic obstacle avoidance and map updates]
+    E --> F[Map sharing between robots]
+    F -.stretch goal.-> G[Testing on real hardware]
+```
+
+The proposal also includes a literature review, an impact assessment, a risk register, a timeline and a sustainability assessment.
+
+**Timeline**
+
+![Gantt chart for the proposed dissertation](images/gantt.png)
+
+**Risk heat map**
+
+<img src="images/risk-heatmap.png" width="60%" alt="Heat map of likelihood, impact and risk score"/>
+
+## About me
+
+I'm **Pruthvi Geedh**, a robotics and physical AI engineer in London. I studied MSc Robotics at the University of Bristol, lead solutions engineering at Neuracore and founded ARTHÉ, an open-source robotics community.
+
+[Website](https://pruthvigeedh.com) · [LinkedIn](https://linkedin.com/in/pruthvigeedh) · [X](https://x.com/pgeedh99) · [Newsletter](https://pruthvigeedh.substack.com)
+
+## Academic integrity
+
+This repository is for learning and reference. Do not submit any of it as your own assessed work. Cite what you use and follow your university's rules on plagiarism, collusion and the use of AI tools. It is not official University of Bristol or UWE Bristol material.
+
+## Licence
+
+[MIT](LICENSE). It does not cover the module specifications, university logos or figures from third-party sources.
